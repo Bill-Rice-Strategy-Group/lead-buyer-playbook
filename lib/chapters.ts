@@ -14,7 +14,8 @@ const manuscriptDirectory = path.join(process.cwd(), 'manuscript');
 
 // Define the content structure
 const FRONT_MATTER_FILES = ['dedication', 'preface'];
-const BACK_MATTER_FILES = ['about-the-author', 'acknowledgements', 'afterword'];
+// also-by-bill-rice is generated from billriceusa/books-shared series/catalog.json (npm run also-by).
+const BACK_MATTER_FILES = ['about-the-author', 'acknowledgements', 'afterword', 'also-by-bill-rice'];
 const EXCLUDED_FILES = ['titlepage', 'copyright', 'toc', 'back-cover']; // These are integrated into homepage or excluded from reading
 
 function getContentType(filename: string): 'front-matter' | 'chapter' | 'back-matter' | 'excluded' {
