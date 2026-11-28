@@ -43,6 +43,10 @@ The final book must be assembled in this exact order.
 21. `afterword.md`
 22. `acknowledgements.md`
 23. `about-the-author.md`
+24. `also-by-bill-rice.md` (generated: never hand-edit. Run `npm run also-by` before every build so the
+    printing carries the current list from billriceusa/books-shared `series/catalog.json`, the same list
+    billrice.com/books shows. Needs the sibling clone at `../books-shared`; `npm run also-by -- --check`
+    fails if the committed copy has drifted.)
 
 ---
 

@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "also-by": "node ../books-shared/kit/scripts/also_by.mjs --book lead-buyers-playbook --catalog ../books-shared/series/catalog.json --out manuscript/also-by-bill-rice.md"
   },
   "dependencies": {
     "gray-matter": "^4.0.3",
